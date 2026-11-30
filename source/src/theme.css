@@ -1,0 +1,18 @@
+/* D37.3 配色トークン：カフェの街・温かい配色 */
+:root {
+  --cream: #FFF6E6;
+  --cream-deep: #F6E7C9;
+  --tomato: #E5533D;
+  --tomato-dark: #B83A28;
+  --espresso: #2B2320;
+  --espresso-soft: #2B2320cc;
+  --butter: #F4C152;
+  --mint: #5BB89A;
+  --muted: #7a6a5c;
+  --line: #E8D8BC;
+  --veil: #2B232099;
+  --radius: 16px;
+  --focus: #1f7a62;
+  --font-ui: 'Yu Gothic UI', 'Hiragino Sans', Meiryo, 'Segoe UI', sans-serif;
+  --font-num: 'Arial Black', 'Segoe UI Black', Arial, sans-serif;
+}
